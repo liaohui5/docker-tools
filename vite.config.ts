@@ -40,6 +40,9 @@ export default defineConfig({
     },
   },
 
+  // base
+  base: "/docker-tools/",
+
   build: {
     // 打包相关配置: https://cn.vite.dev/config/build-options
     target: "es2020",
