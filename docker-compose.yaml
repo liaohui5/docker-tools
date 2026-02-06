@@ -1,0 +1,8 @@
+services:
+  docker-tools-web:
+    container_name: docker-tools-web
+    build:
+      context: "."
+    ports:
+      - 8080:80
+    restart: always
